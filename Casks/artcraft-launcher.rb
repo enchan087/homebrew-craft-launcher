@@ -1,6 +1,6 @@
 cask "artcraft-launcher" do
-  version "0.21.0"
-  sha256 "abab581fb8933f8f0ab882475f10f187a244faca4e2834817a2682ad50c3e313"
+  version "0.21.1"
+  sha256 "30a5c41cf992256277824f146da0efa2d98535b005d65f6f77d6d6a167bf11ea"
 
   url "https://github.com/storytold/craft-launcher/releases/download/v#{version}/artcraft-launcher-#{version}-macos-universal.dmg"
   name "ArtCraft Launcher"
